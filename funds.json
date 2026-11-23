@@ -1,15 +1,15 @@
 {
-  "asOf": "2026-11-16 10:13 UTC",
+  "asOf": "2026-11-23 11:23 UTC",
   "sleeves": {
     "small": [
       {
         "name": "BANDHAN Small Cap Fund - Direct Plan - Growth",
         "schemeCode": 147946,
-        "nav": 57.075,
-        "navDate": "2026-11-13",
-        "return1y": 9.255359877488512,
-        "return3y": 21.9206573802198,
-        "return5y": 19.27781904563779
+        "nav": 56.575,
+        "navDate": "2026-11-20",
+        "return1y": 8.98670776343673,
+        "return3y": 21.227064747918067,
+        "return5y": 20.133685320666906
       },
       {
         "name": "Invesco India Smallcap Fund Direct Growth",
@@ -21,11 +21,11 @@
       {
         "name": "Nippon India Small Cap Fund - Direct Plan - Growth Option",
         "schemeCode": 118778,
-        "nav": 204.2367,
-        "navDate": "2026-11-13",
-        "return1y": 7.003487204850245,
-        "return3y": 13.325959217924899,
-        "return5y": 17.125684275916186
+        "nav": 203.474,
+        "navDate": "2026-11-20",
+        "return1y": 6.386460684526196,
+        "return3y": 12.726500937938322,
+        "return5y": 17.936515171491173
       }
     ],
     "mid": [
@@ -37,100 +37,100 @@
         "return5y": 21.21
       },
       {
-        "name": "Motilal Oswal Large and Midcap Fund - Direct Plan - Growth",
-        "schemeCode": 147704,
-        "nav": 41.5889,
-        "navDate": "2026-11-13",
-        "return1y": 10.023836041894295,
-        "return3y": 21.412297381763,
-        "return5y": 18.1461897646102
+        "name": "Motilal Oswal Nifty Midcap 150 Index Fund - Direct Plan - Growth",
+        "schemeCode": 147622,
+        "nav": 41.344,
+        "navDate": "2026-11-20",
+        "return1y": 2.0252546066090504,
+        "return3y": 13.8860110516966,
+        "return5y": 15.333385075991535
       },
       {
-        "name": "Edelweiss Mid Cap Fund - Direct Plan - Growth",
-        "schemeCode": 140228,
-        "nav": 127.607,
-        "navDate": "2026-11-13",
-        "return1y": 4.886488796830557,
-        "return3y": 18.961267833772744,
-        "return5y": 17.034596497835118
+        "name": "Edelweiss Large & Mid Cap Fund - Direct Plan - Growth",
+        "schemeCode": 140175,
+        "nav": 110.937,
+        "navDate": "2026-11-20",
+        "return1y": 4.3916439258492534,
+        "return3y": 14.542194061821334,
+        "return5y": 13.758651117071041
       }
     ],
     "flexi": [
       {
         "name": "BANK OF INDIA FLEXI CAP FUND - Direct Plan - Growth",
         "schemeCode": 148404,
-        "nav": 43.31,
-        "navDate": "2026-11-13",
-        "return1y": 11.336760925449884,
-        "return3y": 18.269523527398412,
-        "return5y": 16.045569090387634
+        "nav": 43.4,
+        "navDate": "2026-11-20",
+        "return1y": 11.396303901437355,
+        "return3y": 18.00682057211944,
+        "return5y": 17.018004663396002
       },
       {
         "name": "Quant Flexi Cap Fund - Direct Plan - Growth Option",
         "schemeCode": 120843,
-        "nav": 122.749,
-        "navDate": "2026-11-13",
-        "return1y": 10.09550358228124,
-        "return3y": 15.408380644072505,
-        "return5y": 14.093603209819626
+        "nav": 123.3201,
+        "navDate": "2026-11-20",
+        "return1y": 9.846249223942038,
+        "return3y": 15.373271150418976,
+        "return5y": 14.783681771451974
       },
       {
         "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
         "schemeCode": 118955,
-        "nav": 2363.763,
-        "navDate": "2026-11-13",
-        "return1y": 4.37795496725939,
-        "return3y": 17.323481400022,
-        "return5y": 16.702007413023345
+        "nav": 2427.514,
+        "navDate": "2026-11-20",
+        "return1y": 6.126397887539459,
+        "return3y": 17.96307046940506,
+        "return5y": 18.46275945454896
       }
     ],
     "thematic": [
       {
         "name": "ICICI Prudential Infrastructure Fund - Direct Plan - Growth",
         "schemeCode": 120621,
-        "nav": 213.48,
-        "navDate": "2026-11-13",
-        "return1y": -1.6583747927031656,
-        "return3y": 15.59783943236246,
-        "return5y": 19.138468711068256
+        "nav": 213.66,
+        "navDate": "2026-11-20",
+        "return1y": -1.0421008753647376,
+        "return3y": 15.294812035335713,
+        "return5y": 20.35393821433327
       },
       {
         "name": "Aditya Birla Sun Life Manufacturing Equity Fund - Direct Plan - GROWTH",
         "schemeCode": 133516,
-        "nav": 43.62,
-        "navDate": "2026-11-13",
-        "return1y": 17.955651703623587,
-        "return3y": 20.468000965673895,
-        "return5y": 15.039120324734977
+        "nav": 43.44,
+        "navDate": "2026-11-20",
+        "return1y": 17.405405405405403,
+        "return3y": 20.046002098191074,
+        "return5y": 16.01385763877028
       }
     ],
     "liquid": [
       {
         "name": "SBI LIQUID FUND - Direct Plan - Growth",
         "schemeCode": 119800,
-        "nav": 4488.1259,
-        "navDate": "2026-11-15",
-        "return1y": 6.5132875633324705,
-        "return3y": 6.863864663198727,
-        "return5y": 6.4130566528261435
+        "nav": 4493.234,
+        "navDate": "2026-11-22",
+        "return1y": 6.51667712299524,
+        "return3y": 6.857826194050953,
+        "return5y": 6.423357679082753
       },
       {
         "name": "Axis Liquid Fund - Direct Plan - Growth Option",
         "schemeCode": 120389,
-        "nav": 3195.7164,
-        "navDate": "2026-11-15",
-        "return1y": 6.613097393668932,
-        "return3y": 6.965304288600738,
-        "return5y": 6.498968671050687
+        "nav": 3199.2512,
+        "navDate": "2026-11-22",
+        "return1y": 6.611183884720462,
+        "return3y": 6.957290284878148,
+        "return5y": 6.508685525142166
       },
       {
         "name": "HDFC Liquid Fund - Direct Plan - Growth Option",
         "schemeCode": 119091,
-        "nav": 5637.4947,
-        "navDate": "2026-11-15",
-        "return1y": 6.511703753179332,
-        "return3y": 6.886040509344227,
-        "return5y": 6.42365201299675
+        "nav": 5643.6156,
+        "navDate": "2026-11-22",
+        "return1y": 6.508682369929009,
+        "return3y": 6.878122681764864,
+        "return5y": 6.433302233219673
       }
     ]
   }
