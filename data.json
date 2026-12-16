@@ -1,8 +1,8 @@
 {
-  "sensex": 83918.56,
+  "sensex": 83528.36,
   "high52w": 85883.5,
-  "pe": 21.12,
-  "asOf": "2026-12-16 04:50 UTC",
+  "pe": 20.91,
+  "asOf": "2026-12-16 20:00 UTC",
   "sensexFetchOk": true,
-  "peFetchOk": false
+  "peFetchOk": true
 }
